@@ -1,0 +1,4 @@
+INFO Application started
+ERROR Disk failure on device 1
+ERROR Disk failure on device 2
+INFO Application stopped
